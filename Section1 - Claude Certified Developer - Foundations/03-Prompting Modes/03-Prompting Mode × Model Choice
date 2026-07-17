@@ -1,0 +1,40 @@
+## Prompting Mode × Model Choice
+
+### Definition
+Prompting mode and model choice are two related settings that should be optimized together.
+
+### Relationship
+- A **more capable model** may succeed with **Zero-shot**.
+- A **smaller model** may need **One-shot** or **Multi-shot** to achieve similar quality.
+
+### Trade-off
+
+| Option | Benefit | Cost |
+|--------|---------|------|
+| Stronger model | Better capability with fewer examples | Higher model cost |
+| More prompt examples | Improves weaker models | Higher token cost |
+
+### Best Practice
+- Start with the **simplest model** and the **fewest examples**.
+- Use **evals** to measure quality.
+- Only increase model capability or add examples if evals show it's necessary.
+
+### Key Takeaways
+- Model choice and prompting mode work together.
+- Better models often require fewer examples.
+- Smaller models can compensate with good examples.
+- Optimize both for the best balance of quality and cost.
+- Let **evals** guide your decisions.
+
+### ⚠️ Exam Trap
+Don't automatically choose:
+- the most powerful model ❌
+- the most examples ❌
+
+Choose the **smallest model** and the **fewest examples** that meet your quality requirements.
+
+### Self-Test
+- How are model choice and prompting mode related?
+- Why can a stronger model use Zero-shot successfully?
+- How can examples improve a smaller model's performance?
+- What should determine whether you change the model or add examples?
